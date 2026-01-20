@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAORI Café | Café Orgánico del Ecuador</title>
+
+  <!-- Tipografía elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --verde: #1f3d2b;
+      --cafe: #4b2e1e;
+      --beige: #f4f1ec;
+      --dorado: #c2a25d;
+      --blanco: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--beige);
+      color: var(--cafe);
+      line-height: 1.8;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      letter-spacing: 1px;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+      url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+      background-size: cover;
+      background-position: center;
+      color: var(--blanco);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      max-width: 700px;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      color: var(--verde);
+      margin-bottom: 30px;
+      font-size: 2.2rem;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      width: 60px;
+      height: 2px;
+      background-color: var(--dorado);
+      display: block;
+      margin-top: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+    }
+
+    .card {
+      background: var(--blanco);
+      padding: 30px;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      color: var(--verde);
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      color: var(--dorado);
+      font-weight: 500;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-family: inherit;
+    }
+
+    form button {
+      background-color: var(--verde);
+      color: var(--blanco);
+      border: none;
+      padding: 12px 25px;
+      cursor: pointer;
+      letter-spacing: 1px;
+    }
+
+    footer {
+      background-color: var(--verde);
+      color: var(--blanco);
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HOME -->
+  <header>
+    <h1>KAORI Café</h1>
+    <p>
+      Aroma natural, origen auténtico y café orgánico ecuatoriano de altura.
+      <br><span class="highlight">Desde Zamora-Chinchipe para el mundo.</span>
+    </p>
+  </header>
+
+  <!-- NOSOTROS -->
+  <section>
+    <h2 class="section-title">Nosotros</h2>
+    <p>
+      KAORI Café nace en el corazón del Ecuador con el propósito de ofrecer un café orgánico
+      premium que represente la riqueza natural, cultural y humana de nuestras tierras.
+      <br><br>
+      <strong>KAORI</strong> simboliza el aroma que conecta memoria, naturaleza y origen.
+      <strong>Cashy</strong> representa la pureza del entorno y el respeto por la tierra.
+    </p>
+  </section>
+
+  <!-- ORIGEN -->
+  <section>
+    <h2 class="section-title">Origen</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Zamora-Chinchipe, Ecuador</h3>
+        <p>
+          Región andino-amazónica reconocida por su biodiversidad, suelos fértiles
+          y condiciones ideales para el cultivo de café orgánico de alta calidad.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Producción Sostenible</h3>
+        <p>
+          Prácticas agrícolas responsables, procesos artesanales y respeto
+          por los ciclos naturales.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section>
+    <h2 class="section-title">Productos</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Café Orgánico en Grano</h3>
+        <p>
+          Selección premium, ideal para mercados especializados y exportación internacional.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Café Orgánico Molido</h3>
+        <p>
+          Conserva aroma, sabor y cuerpo, pensado para consumidores exigentes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOSTENIBILIDAD -->
+  <section>
+    <h2 class="section-title">Sostenibilidad</h2>
+    <p>
+      KAORI Café promueve el impacto positivo ambiental y social,
+      fortaleciendo comunidades locales y preservando los ecosistemas
+      donde nace nuestro café.
+    </p>
+  </section>
+
+  <!-- CONTACTO -->
+  <section>
+    <h2 class="section-title">Contacto</h2>
+    <p>
+      Enfocado en relaciones B2B y exportación internacional.
+    </p>
+    <form>
+      <input type="text" placeholder="Nombre">
+      <input type="email" placeholder="Correo electrónico">
+      <textarea rows="5" placeholder="Mensaje"></textarea>
+      <button>Enviar mensaje</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2026 KAORI Café · Café Orgánico del Ecuador
+  </footer>
+
+</body>
+</html>
